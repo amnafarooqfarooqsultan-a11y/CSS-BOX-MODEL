@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>assignment 5</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <h1>CSS BOX MODEL</h1>
+    <!--part 1+2-->
+    <h2> Box Sizing Comparision</h2>
+    <h3>1_CONTENT BOX</h3>
+    <div class="contentbox">
+        <p>This box uses content-box.The padding and border increase the overall size of the box.
+        </p>
+    </div>
+    <!--border box-->
+    <h3>2_BORDER BOX</h3>
+    <div class="borderbox">
+        <p>This box uses border-box.The padding and border are included inside the box size.
+        </p>
+    </div>
+    <!--OBSERVATION QUESTION ANSWER:
+     Part 2: (practical observation)
+1-What is the declared width of both boxes?
+     300px
+2-Which box appears larger in actual size?
+    Content box
+3-How do padding and border affect the size of the box?
+   They increase the total size in content-box but are included within the width in                border-box.  
+4-What is the main difference between content-box and border-box?
+ content-box applies width only to content, while border-box includes padding and border. 
+5-Why do developers mostly use border-box?
+  Because it makes layouts easier and more predictable. -->
+    <!--part 3-->
+    <h3>3_PRODUCT CARD</h3>
+    <div class="product">
+        <img src="https://audionic.co/cdn/shop/files/AirbudSignatureS680-Image-1_3_copy.png?v=1776334398" height="100" width="100">
+        <h4>NAME:</h4>
+        <p>EARBUDS</p>
+        <h4>BRAND:</h4>
+        <p>AUDIONIC</p>
+        <h4>PRICE:</h4>
+        <p>3500 RS</p>
+        <h4>DESCRIPTION:</h4>
+    <p>
+    Audionic earbuds deliver clear sound quality with deep bass and a comfortable fit.
+    They offer long battery life and seamless wireless     connectivity for everyday use.
+    </p>
+    <button>Buy Now</button>
+    </div>
+<!--part 4-->
+<h3>4_BONUS CHALLENGES</h3>
+<div class="container1">
+  <div id="box1">Experiment 1</div>
+  <div id="box2">Experiment 1</div>
+</div>
+<div class="container2">
+    <div id="box3">Experiment 2</div>
+    <div id="box4">Experimemnt 2</div>
+</div>
+<!--PART 4:(bonus challenges)
+1-In which experiment did the layout break?
+     Content box
+2-In which experiment did the boxes fit properly?
+     Border box
+3-What is the reason behind this behavior?
+     In content-box, padding and border increase the total width. In border-box, they are included within the specified width. -->
+</body>
+</html>
