@@ -1,0 +1,1 @@
+# This project is a practice exercise for understanding the CSS Box Model.
